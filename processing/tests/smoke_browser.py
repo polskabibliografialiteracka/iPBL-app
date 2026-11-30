@@ -38,6 +38,17 @@ def main():
             assert '150' in page.locator('body').inner_text()
             assert '2026' in page.locator('body').inner_text()
             assert not errors,errors
+            citation = page.locator('.about--app .about-copy [data-ipbl-citation]')
+            citation.wait_for(state='attached',timeout=30000)
+            assert citation.count() == 1
+            page.context.grant_permissions(['clipboard-read','clipboard-write'])
+            for lang in ['PL','EN']:
+                button = citation.get_by_role('button',name='Kopiuj cytowanie ('+lang+')')
+                button.click(timeout=20000)
+                entry = citation.locator('p[lang="'+lang.lower()+'"]').inner_text()
+                assert 'Wachek, B., Perliński, D.' in entry
+                assert '0.4.0' in entry
+                assert page.evaluate('navigator.clipboard.readText()') == entry
             page.locator('tr').filter(has_text='Afisz Teatralny').first.get_by_role(
                 'button',name='Analizuj').click(timeout=20000)
             query=page.get_by_placeholder('Szukaj w rekordach…')

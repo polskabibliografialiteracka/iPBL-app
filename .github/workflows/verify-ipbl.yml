@@ -28,6 +28,7 @@ jobs:
           node --check js/app.bundle.js
           node --check js/search-utils.js
           node --check js/loader.js
+          node --check js/citation.js
       - name: Instalacja środowiska testów przeglądarkowych
         run: |
           python -m pip install 'playwright==1.56.0'

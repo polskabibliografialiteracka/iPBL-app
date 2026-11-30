@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Jeśli korzystasz z aplikacji iPBL, zacytuj ją zgodnie z poniższymi metadanymi. If you use iPBL, please cite it using the metadata below."
+type: software
+title: "iPBL – aplikacja do analizy polskiego internetu literackiego"
+authors:
+  - family-names: Wachek
+    given-names: Barbara
+    affiliation: "Instytut Badań Literackich PAN"
+  - family-names: Perliński
+    given-names: Dariusz
+    affiliation: "Instytut Badań Literackich PAN"
+version: "0.4.0"
+date-released: 2026-11-06
+license: MIT
+url: "https://polskabibliografialiteracka.github.io/iPBL-app/"
+repository-code: "https://github.com/polskabibliografialiteracka/iPBL-app"

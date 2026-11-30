@@ -14,6 +14,7 @@
     await loadScript("js/search-utils.js");
     await loadScript("js/app.bundle.js");
     await loadScript("js/tooltip.js");
+    await loadScript("js/citation.js");
   } catch(error) {
     console.error("Nie udało się uruchomić aplikacji iPBL:",error);
     if(root)root.innerHTML='<div style="max-width:760px;margin:80px auto;padding:24px;font:16px/1.5 Arial,sans-serif;background:#fff;border:1px solid #d9cfc0;border-radius:12px">'+

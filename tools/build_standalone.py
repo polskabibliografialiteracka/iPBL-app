@@ -8,6 +8,7 @@ def data_uri(path:Path,mime="image/png"):
 css=(ROOT/'css/style.css').read_text(encoding='utf-8')
 analytics=(ROOT/'js/analytics.js').read_text(encoding='utf-8')
 tooltip=(ROOT/'js/tooltip.js').read_text(encoding='utf-8')
+citation=(ROOT/'js/citation.js').read_text(encoding='utf-8')
 search_utils=(ROOT/'js/search-utils.js').read_text(encoding='utf-8')
 config=json.loads((ROOT/'config/app.json').read_text(encoding='utf-8'))
 bundle=(ROOT/'js/app.bundle.js').read_text(encoding='utf-8')
@@ -35,6 +36,7 @@ html=f'''<!doctype html>
 <script>{search_utils}</script>
 <script>{bundle}</script>
 <script>{tooltip}</script>
+<script>{citation}</script>
 </body></html>'''
 OUT.parent.mkdir(exist_ok=True)
 OUT.write_text(html,encoding='utf-8')

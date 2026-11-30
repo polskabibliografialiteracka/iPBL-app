@@ -337,3 +337,12 @@ body{--font-geist-sans:Arial,sans-serif;--font-geist-mono:Consolas,monospace;--f
   white-space: normal;
   pointer-events: none;
 }
+
+/* Recommended software citation */
+.ipbl-citation { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.ipbl-citation h3 { margin: 0 0 12px; color: var(--gold-dark); font-size: 16px; }
+.ipbl-citation-entry { margin: 0 0 16px; }
+.ipbl-citation-entry p { margin: 0 0 8px; }
+.ipbl-citation-copy { font: inherit; color: var(--gold-dark); background: transparent; border: 1px solid var(--gold-dark); border-radius: 6px; padding: 6px 12px; cursor: pointer; }
+.ipbl-citation-copy:focus-visible { outline: 2px solid var(--gold-dark); outline-offset: 3px; }
+.ipbl-citation-status { display: block; margin-top: 4px; }
