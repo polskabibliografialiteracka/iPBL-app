@@ -188,6 +188,14 @@ Aplikacja jest rozwijana przez **Zespół ds. przetwarzania danych Pracowni Bibl
 
 Więcej informacji o projekcie i kolekcji iPBL można znaleźć na stronie [Polskiej Bibliografii Literackiej](https://pbl.ibl.waw.pl/).
 
+## Jak cytować aplikację? / How to cite
+
+**PL:** Wachek, B., Perliński, D. (2026). iPBL – aplikacja do analizy polskiego internetu literackiego (wersja 0.4.0) [oprogramowanie]. Instytut Badań Literackich PAN. https://polskabibliografialiteracka.github.io/iPBL-app/
+
+**EN:** Wachek, B., Perliński, D. (2026). iPBL – an application for analysing the Polish literary internet (version 0.4.0) [Computer software]. Institute of Literary Research, Polish Academy of Sciences. https://polskabibliografialiteracka.github.io/iPBL-app/
+
+Metadane cytowania: [CITATION.cff](CITATION.cff). Wskazany numer wersji dotyczy cytowanej wersji oprogramowania. Przy korzystaniu z danych iPBL należy wskazać również źródło danych: [kolekcja iPBL w ELB](https://literarybibliography.eu/en/projects/ipbl).
+
 ## Licencja
 
 ### Kod aplikacji
